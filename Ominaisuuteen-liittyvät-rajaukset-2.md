@@ -12,7 +12,7 @@ Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharet
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1]https://www.lucidchart.com/invitations/accept/79b7871d-25d4-4232-a2c3-4545c1e02e3b
+* ![Use Case 1](https://www.lucidchart.com/publicSegments/view/dccd107f-603a-4120-b0bf-34e5e3a2f1c2/image.png)
 * [Use Case 1](link to use case)
 
 
