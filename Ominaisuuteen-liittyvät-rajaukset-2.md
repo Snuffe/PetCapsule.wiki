@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Häkki
 
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
