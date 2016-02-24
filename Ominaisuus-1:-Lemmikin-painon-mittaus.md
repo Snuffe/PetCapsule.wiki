@@ -7,6 +7,8 @@
 
 Lemmikin painon mittaus on painesensori joka mittaa lemmikin painon. Painon mittaus on mittari joka on sisäänrakennettu ominaisuus ja se on osa laatikon pohjaa.
 
+### Käyttötapaukset
+![Use Case 1](https://www.lucidchart.com/publicSegments/view/dccd107f-603a-4120-b0bf-34e5e3a2f1c2/image.png)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
