@@ -18,7 +18,7 @@ Lemmikin painon mittaus on painesensori joka mittaa lemmikin painon. Painon mitt
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://raw.githubusercontent.com/Snuffe/PetCapsule/master/image.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
