@@ -1,6 +1,6 @@
 # Ominaisuus Lemmikin painon mittaus
 
-* Ominaisuuden vastuuhenkilö: Héssu Hopo
+* Ominaisuuden vastuuhenkilö: Aleksi Ahola
 * Status Hyväksytty
 
 ### Kuvaus
